@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="APEX MOTORS — a curated concept collection of performance machines.">
+<title>APEX MOTORS — Drive Beyond Ordinary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<div class="announcement">CURATED PERFORMANCE · UNMATCHED PRESENCE · SOUTH AFRICA</div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="top">
+  <a class="logo" href="#top">APEX <b>MOTORS</b></a>
+
+  <nav id="site-nav" aria-label="Primary">
+    <a href="#collection">Collection</a>
+    <a href="#standard">Our standard</a>
+    <a href="#contact">Contact</a>
+    <a href="#collection" class="nav-cta">Find your car ↗</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="cta" href="#collection">Find your car ↗</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">THE APEX COLLECTION / 2026</div>
+      <h1>DRIVE BEYOND<br><em>ORDINARY.</em></h1>
+      <p>A considered collection of performance machines for those who love the drive as much as the destination.</p>
+      <div class="actions">
+        <a class="btn" href="#collection">Explore the collection ↗</a>
+        <a class="textlink" href="#standard">Discover our standard ↓</a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#standard" aria-label="Scroll to content"><span></span></a>
+  </section>
+
+  <!-- ================= STANDARD ================= -->
+  <section class="section intro reveal" id="standard">
+    <div class="kicker">01 — THE APEX STANDARD</div>
+    <div class="intro-grid">
+      <h2>Not just a car.<br><span>A feeling.</span></h2>
+      <p class="copy">We believe the right car changes the way every journey feels. Explore a hand-picked concept collection of machines chosen for their design, engineering and character.</p>
+    </div>
+    <div class="stats">
+      <div><strong>01</strong><span>Curated collection</span></div>
+      <div><strong>100%</strong><span>Driver focused</span></div>
+      <div><strong>SA</strong><span>Built for local drivers</span></div>
+    </div>
+  </section>
+
+  <!-- ================= COLLECTION ================= -->
+  <section class="section reveal" id="collection">
+    <div class="kicker">02 — FIND YOUR MACHINE</div>
+    <div class="heading">
+      <div>
+        <h2>The collection<span style="color:var(--gold)">.</span></h2>
+        <p class="copy">Distinctive machines. Find the one that feels like you.</p>
+      </div>
+      <span id="count" class="kicker">10 VEHICLES</span>
+    </div>
+
+    <div class="filters">
+      <input id="search" placeholder="Search make or model..." aria-label="Search make or model">
+      <select id="brand" aria-label="Filter by brand">
+        <option value="all">All marques</option>
+      </select>
+      <select id="sort" aria-label="Sort cars">
+        <option value="featured">Sort: Featured</option>
+        <option value="low">Price: Low to high</option>
+        <option value="high">Price: High to low</option>
+        <option value="year">Year: Newest first</option>
+      </select>
+    </div>
+
+    <div class="active-filters" id="activeFilters"></div>
+
+    <div class="grid" id="cars"></div>
+
+    <div id="empty" class="empty-state hidden">
+      <p>No cars match your search. Try another term or clear your filters.</p>
+      <button type="button" class="clear-filters" id="clearFilters">Clear all filters</button>
+    </div>
+
+    <p class="note">Demo inventory and prices are illustrative only, not live offers. Confirm vehicle specifications and availability with a dealer.</p>
+  </section>
+
+  <!-- ================= FEATURE + ANIMATED PORSCHE ================= -->
+  <section class="feature reveal">
+    <div class="feature-img" aria-hidden="true">
+      <div class="speedlines">
+        <i style="top:14%;--sp:1.40s;--dl:-0.20s"></i>
+        <i style="top:24%;--sp:1.05s;--dl:-0.70s"></i>
+        <i style="top:34%;--sp:1.70s;--dl:-0.40s"></i>
+        <i style="top:44%;--sp:0.90s;--dl:-0.10s"></i>
+        <i style="top:54%;--sp:1.25s;--dl:-0.90s"></i>
+        <i style="top:64%;--sp:1.55s;--dl:-0.50s"></i>
+        <i style="top:74%;--sp:1.10s;--dl:-1.10s"></i>
+        <i style="top:84%;--sp:1.80s;--dl:-0.30s"></i>
+      </div>
+
+      <div class="car-wrap">
+        <div class="car-glow"></div>
+        <!-- Porsche 911-inspired silhouette -->
+        <svg class="car-svg" viewBox="0 0 440 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Porsche 911 silhouette driving">
+          <defs>
+            <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f6e8c8"/>
+              <stop offset="26%" stop-color="#e0c894"/>
+              <stop offset="58%" stop-color="#c3a465"/>
+              <stop offset="82%" stop-color="#8f7340"/>
+              <stop offset="100%" stop-color="#5f4a22"/>
+            </linearGradient>
+            <linearGradient id="glassGrad" x1="0.1" y1="0" x2="0.6" y2="1">
+              <stop offset="0%" stop-color="#b9c8d6"/>
+              <stop offset="45%" stop-color="#5a6572"/>
+              <stop offset="100%" stop-color="#1a2027"/>
+            </linearGradient>
+            <linearGradient id="shadowGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#000" stop-opacity=".72"/>
+              <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="headGlow">
+              <stop offset="0%" stop-color="#fff6dc" stop-opacity=".95"/>
+              <stop offset="55%" stop-color="#ffe6a8" stop-opacity=".35"/>
+              <stop offset="100%" stop-color="#ffe6a8" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#ffe9b0" stop-opacity=".42"/>
+              <stop offset="100%" stop-color="#ffe9b0" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <ellipse cx="206" cy="134" rx="184" ry="6" fill="url(#shadowGrad)"/>
+          <path d="M384 66 L440 48 L440 94 L384 86 Z" fill="url(#beamGrad)"/>
+
+          <!-- body -->
+          <path d="M28 106 L28 84 C28 74 34 69 46 67 L88 60 C106 56 120 47 134 34 C150 19 170 13 194 13 L234 13 C256 13 270 19 282 30 L308 54 C320 61 336 64 352 65 L368 67 C380 69 386 77 386 87 L386 106 Z" fill="url(#bodyGrad)"/>
+
+          <!-- wheel wells -->
+          <path d="M74 106 A26 26 0 0 1 126 106 Z" fill="#0a0a0c"/>
+          <path d="M286 106 A26 26 0 0 1 338 106 Z" fill="#0a0a0c"/>
+
+          <!-- glasshouse -->
+          <path d="M140 45 C156 28 172 21 194 20 L234 20 C252 20 264 25 274 34 L296 54 L152 54 Z" fill="url(#glassGrad)"/>
+          <path d="M228 20 L228 54" stroke="#e6d3a8" stroke-opacity=".85" stroke-width="2.5"/>
+          <path d="M140 45 C156 28 172 21 194 20 L234 20 C252 20 264 25 274 34 L296 54" fill="none" stroke="#f5ecd8" stroke-opacity=".4" stroke-width="1.6"/>
+          <path d="M152 54 L296 54" stroke="#f5ecd8" stroke-opacity=".22" stroke-width="1.6"/>
+
+          <path d="M134 34 C150 19 170 13 194 13 L234 13 C256 13 270 19 282 30" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.6"/>
+          <path d="M42 78 C120 70 260 70 380 80" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.6"/>
+          <path d="M252 56 L252 100" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/>
+          <rect x="258" y="62" width="14" height="3" rx="1.5" fill="#000" opacity=".35"/>
+
+          <path d="M96 66 L132 61" stroke="#000" stroke-opacity=".28" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M98 72 L130 67" stroke="#000" stroke-opacity=".2" stroke-width="3" stroke-linecap="round"/>
+
+          <rect x="26" y="64" width="10" height="13" rx="4" fill="#e2503b"/>
+          <rect x="26" y="64" width="10" height="4" rx="2" fill="#ff9078" opacity=".85"/>
+
+          <circle cx="372" cy="70" r="26" fill="url(#headGlow)"/>
+          <ellipse cx="372" cy="70" rx="11" ry="8" fill="#fff8e4"/>
+          <ellipse cx="372" cy="70" rx="11" ry="8" fill="none" stroke="#d9c18e" stroke-width="1.4"/>
+          <path d="M372 82 L372 96" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/>
+
+          <!-- rear wheel -->
+          <g transform="translate(100 108)">
+            <circle r="25" fill="#0b0b0d"/>
+            <circle r="25" fill="none" stroke="#2c2c31" stroke-width="2"/>
+            <circle r="16" fill="#141417" stroke="#4b4b53" stroke-width="1.6"/>
+            <path d="M-19 5 A19 19 0 0 1 -6 -18" stroke="#c8a96b" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/>
+            <g class="spokes">
+              <g stroke="#a9a9b3" stroke-width="2.6" stroke-linecap="round">
+                <path d="M0 -14 V14"/>
+                <path d="M-12.1 -7 L12.1 7"/>
+                <path d="M-12.1 7 L12.1 -7"/>
+              </g>
+              <circle r="4.6" fill="#c8a96b"/>
+              <circle r="1.7" fill="#0b0b0d"/>
+            </g>
+          </g>
+
+          <!-- front wheel -->
+          <g transform="translate(312 108)">
+            <circle r="25" fill="#0b0b0d"/>
+            <circle r="25" fill="none" stroke="#2c2c31" stroke-width="2"/>
+            <circle r="16" fill="#141417" stroke="#4b4b53" stroke-width="1.6"/>
+            <path d="M-19 5 A19 19 0 0 1 -6 -18" stroke="#c8a96b" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/>
+            <g class="spokes">
+              <g stroke="#a9a9b3" stroke-width="2.6" stroke-linecap="round">
+                <path d="M0 -14 V14"/>
+                <path d="M-12.1 -7 L12.1 7"/>
+                <path d="M-12.1 7 L12.1 -7"/>
+              </g>
+              <circle r="4.6" fill="#c8a96b"/>
+              <circle r="1.7" fill="#0b0b0d"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="car-stage-arrows"><span></span><span></span></div>
+    </div>
+
+    <div class="feature-copy">
+      <div class="kicker">ENGINEERED TO BE FELT</div>
+      <h2>Every detail<br>has a purpose.</h2>
+      <p class="copy">From the first glance to the first corner, great automotive design balances power, precision and presence.</p>
+      <a class="outline" href="#collection">Explore available cars ↗</a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section reveal" id="contact">
+    <div class="kicker">03 — START THE CONVERSATION</div>
+    <div class="contact-box">
+      <div>
+        <h2>Your next drive<br><span style="color:var(--gold)">starts here.</span></h2>
+        <p class="copy">Found something you love? Start a conversation with our team.</p>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Hi%20APEX%20MOTORS%2C%20I%27m%20interested%20in%20your%20car%20collection.">Enquire on WhatsApp ↗</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-newsletter">
+    <div>
+      <div class="kicker">STAY IN THE LOOP</div>
+      <h3>New arrivals. Curated drops. Stories from the road.</h3>
+      <p>Join the APEX list — no spam, just the good stuff.</p>
+    </div>
+    <form class="newsletter-form" id="newsletterForm" novalidate>
+      <label for="newsletter-email" class="sr-only">Email address</label>
+      <div class="newsletter-row">
+        <input type="email" id="newsletter-email" placeholder="your@email.com" required>
+        <button type="submit">Subscribe ↗</button>
+      </div>
+      <p class="newsletter-msg" id="newsletterMsg" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="logo" href="#top">APEX <b>MOTORS</b></a>
+      <p>A curated concept collection of performance machines for drivers who believe the journey matters as much as the destination.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="X">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.6l4.4 2.4-4.4 2.4z" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.5-4.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="footer-col" aria-label="Explore">
+      <h4>Explore</h4>
+      <a href="#collection">Collection</a>
+      <a href="#standard">Our standard</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <nav class="footer-col" aria-label="Marques">
+      <h4>Marques</h4>
+      <a href="#collection" data-marque="Porsche">Porsche</a>
+      <a href="#collection" data-marque="BMW">BMW</a>
+      <a href="#collection" data-marque="Mercedes-AMG">Mercedes-AMG</a>
+      <a href="#collection" data-marque="Audi">Audi</a>
+      <a href="#collection" data-marque="Lamborghini">Lamborghini</a>
+    </nav>
+
+    <div class="footer-col footer-contact">
+      <h4>Visit</h4>
+      <p>Sandton, Johannesburg<br>South Africa</p>
+      <a href="mailto:hello@apexmotors.co.za">hello@apexmotors.co.za</a>
+      <a href="tel:+27110000000">+27 11 000 0000</a>
+      <a href="#contact">Book an appointment ↗</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> APEX MOTORS · CONCEPT WEBSITE</span>
+    <span class="footer-tag">Drive beyond ordinary.</span>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- ================= FLOATING UI ================= -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= MODAL ================= -->
+<dialog id="modal">
+  <button class="close" id="close" aria-label="Close">×</button>
+  <div id="modalContent"></div>
+</dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>
